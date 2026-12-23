@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Card</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background-color: white;
+            width: 320px;
+            padding: 25px;
+            margin: 20px;
+            border: 2px solid navy;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 10px gray;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background-color: lightyellow;
+        }
+
+        .card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        h2 {
+            color: navy;
+        }
+
+        p {
+            color: darkslategray;
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <img src="https://via.placeholder.com/120"
+             alt="Student Photo">
+
+        <h2>Your Name</h2>
+
+        <p><b>Course:</b> B.Tech CSE</p>
+
+        <p><b>University:</b> Rungta University</p>
+
+        <p><b>Roll No:</b> 101</p>
+
+        <p><b>Email:</b> student@gmail.com</p>
+
+    </div>
+
+</body>
+</html>

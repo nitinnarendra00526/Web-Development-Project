@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+</head>
+<body>
+
+    <h1>College Annual Event 2026</h1>
+
+    <p>
+        Welcome to our college annual event.
+        Register yourself to participate.
+    </p>
+
+    <form>
+
+        <label>Participant Name:</label>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"
+               pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+
+        <label>Event Category:</label>
+
+        <select name="event" required>
+            <option value="">Select Event</option>
+            <option>Dance</option>
+            <option>Singing</option>
+            <option>Sports</option>
+            <option>Technical Quiz</option>
+        </select>
+
+        <br><br>
+
+        <input type="checkbox" required>
+        I accept the terms and conditions.
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
